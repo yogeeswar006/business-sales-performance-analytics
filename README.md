@@ -34,6 +34,11 @@ A Python-based data analytics project that analyses business sales data to ident
 5. Country-wise sales analysis.
 6. KPI calculation.
 7. Business insights and recommendations.
+8. ## Business Sales Dashboard
+
+The dashboard visualizes monthly revenue, top-selling products, country-wise sales, and transaction revenue distribution.
+
+![Business Sales Dashboard](Business_Sales_Dashboard.png)
 
 ## Conclusion
 This project demonstrates how Python and data visualization can help businesses understand sales performance and make data-driven decisions.
